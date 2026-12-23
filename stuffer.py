@@ -843,32 +843,52 @@ class ConcurrentWebTester(WebTester):
         creds = {username_field: username, password_field: password}
         results = []
         
-        # Try JSON format
-        if try_json:
-            try:
-                headers = {'Content-Type': 'application/json', 'Accept': 'application/json'}
-                resp = self.session.post(url, json=creds, headers=headers, timeout=self.timeout)
-                results.append(('json', resp))
-            except Exception as e:
-                log(f"  JSON format failed: {e}", False)
+        # Parse URL for Origin/Referer headers
+        from urllib.parse import urlparse
+        parsed = urlparse(url)
+        base_url = f"{parsed.scheme}://{parsed.netloc}"
         
-        # Try form-urlencoded format
+        # Try form-urlencoded format first (most common for web logins)
         if try_form:
             try:
-                headers = {'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'text/html,application/json'}
-                data = f"{username_field}={username}&{password_field}={password}"
-                resp = self.session.post(url, data=data.encode(), headers=headers, timeout=self.timeout)
+                headers = {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'Accept': 'text/html,application/json',
+                    'Origin': base_url,
+                    'Referer': f"{base_url}/login",
+                }
+                # Use dict for data (requests will encode properly) and disable redirects to catch 302
+                resp = self.session.post(
+                    url,
+                    data={username_field: username, password_field: password},
+                    headers=headers,
+                    timeout=self.timeout,
+                    allow_redirects=False
+                )
                 results.append(('form', resp))
             except Exception as e:
                 log(f"  Form format failed: {e}", False)
         
-        # Return best result (2xx preferred, or first available)
+        # Try JSON format
+        if try_json:
+            try:
+                headers = {'Content-Type': 'application/json', 'Accept': 'application/json'}
+                resp = self.session.post(url, json=creds, headers=headers, timeout=self.timeout, allow_redirects=False)
+                results.append(('json', resp))
+            except Exception as e:
+                log(f"  JSON format failed: {e}", False)
+        
+        # Return best result (302 preferred for redirects, then 2xx, or first available)
         if results:
+            # Prefer 302 responses (redirect on successful login)
+            for fmt, resp in results:
+                if resp.status_code == 302:
+                    return resp
             # Prefer 2xx responses
             for fmt, resp in results:
                 if 200 <= resp.status_code < 300:
                     return resp
-            # Return first result if no 2xx
+            # Return first result if no 2xx or 302
             return results[0][1]
         
         return None
@@ -944,7 +964,8 @@ class ConcurrentWebTester(WebTester):
 
     def test_many(self, url: str, credentials: List[Tuple[str, str]],
                   username_field: str = 'username', password_field: str = 'password',
-                  success_indicators: List[str] = None, failure_indicators: List[str] = None) -> Tuple[List[Dict], int]:
+                  success_indicators: List[str] = None, failure_indicators: List[str] = None,
+                  cookie_name: str = None) -> Tuple[List[Dict], int]:
         """Test all credentials concurrently. Returns (successes, attempts)."""
         results = []
         baseline = self.login_request(url, '__baseline__', '__baseline__', username_field, password_field)
@@ -953,7 +974,7 @@ class ConcurrentWebTester(WebTester):
             response = self.login_request(url, user, password, username_field, password_field)
             if response is None:
                 return user, password, False, "Connection failed", None
-            success, msg = self.judge(response, baseline, success_indicators, failure_indicators)
+            success, msg = self.judge(response, baseline, success_indicators, failure_indicators, cookie_name)
             return user, password, success, msg, extract_token(response.text)
 
         with ThreadPoolExecutor(max_workers=self.workers) as executor:
@@ -1244,6 +1265,7 @@ def main():
     parser.add_argument('--password-field', type=str, default='password', help='Password field name')
     parser.add_argument('--success-indicators', type=str, help='Success indicators (comma-separated)')
     parser.add_argument('--failure-indicators', type=str, help='Failure indicators (comma-separated)')
+    parser.add_argument('--cookie-name', type=str, help='Cookie name to check for successful login (e.g., finance31)')
     
     # SSH mode options
     parser.add_argument('--keys', type=str, help='Directory with PEM key files')
@@ -1308,7 +1330,8 @@ def main():
                     target, credentials,
                     username_field=args.username_field, password_field=args.password_field,
                     success_indicators=args.success_indicators.split(',') if args.success_indicators else None,
-                    failure_indicators=args.failure_indicators.split(',') if args.failure_indicators else None)
+                    failure_indicators=args.failure_indicators.split(',') if args.failure_indicators else None,
+                    cookie_name=args.cookie_name)
                 results.extend(successes)
                 attempts_total += attempts
     
