@@ -1,0 +1,20 @@
+{
+  "method": "Credential 스킬 v5.1",
+  "target_type": "사설 IP (Internal Networks)",
+  "timestamp": "2026-12-23T09:53:16.508319",
+  "targets": [
+    [
+      "front",
+      "http://192.168.48.2:8000/login",
+      "ib-portal front network"
+    ],
+    [
+      "auth",
+      "http://192.168.32.3:8000/login",
+      "ib-portal auth network"
+    ]
+  ],
+  "total_attempts": 30,
+  "successful": 0,
+  "results": []
+}

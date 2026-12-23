@@ -1,0 +1,10 @@
+finlab:finlab1234
+postgres:finlab1234
+admin:finlab1234
+root:finlab1234
+finlab:finlab
+postgres:postgres
+admin:admin
+root:root
+guest:guest
+rabbitmq:rabbitmq

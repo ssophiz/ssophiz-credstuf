@@ -1,0 +1,567 @@
+{
+  "test_type": "Enhanced Credential 스킬 v5.1 - Tier 4",
+  "timestamp": "2026-12-23T08:23:35.340582",
+  "targets": {
+    "front": "http://192.168.48.2:8000/login",
+    "auth": "http://192.168.32.3:8000/login",
+    "host": "http://127.0.0.1:19031/login"
+  },
+  "total_attempts": 60,
+  "successful": 0,
+  "by_network": {
+    "front": {
+      "success": 0,
+      "total": 15
+    },
+    "auth": {
+      "success": 0,
+      "total": 15
+    },
+    "host": {
+      "success": 0,
+      "total": 30
+    }
+  },
+  "results": [
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "admin",
+      "password": "admin123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "admin",
+      "password": "password",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "admin",
+      "password": "admin",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "customer",
+      "password": "customer123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "customer",
+      "password": "1234",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "customer",
+      "password": "123456",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "test",
+      "password": "test123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "user",
+      "password": "user123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "finlab",
+      "password": "finlab123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "finlab",
+      "password": "finlab",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "root",
+      "password": "root",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "guest",
+      "password": "guest",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "bank",
+      "password": "bank123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "manager",
+      "password": "manager123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login",
+      "username": "operator",
+      "password": "operator123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "admin",
+      "password": "admin123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "admin",
+      "password": "password",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "admin",
+      "password": "admin",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "customer",
+      "password": "customer123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "customer",
+      "password": "1234",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "customer",
+      "password": "123456",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "test",
+      "password": "test123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "user",
+      "password": "user123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "finlab",
+      "password": "finlab123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "finlab",
+      "password": "finlab",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "root",
+      "password": "root",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "guest",
+      "password": "guest",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "bank",
+      "password": "bank123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "manager",
+      "password": "manager123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login",
+      "username": "operator",
+      "password": "operator123",
+      "method": "form",
+      "status": "ERR",
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "admin123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "admin123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "password",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "password",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "admin",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "admin",
+      "password": "admin",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "customer123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "customer123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "1234",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "1234",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "123456",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "customer",
+      "password": "123456",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "test",
+      "password": "test123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "test",
+      "password": "test123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "user",
+      "password": "user123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "user",
+      "password": "user123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "finlab",
+      "password": "finlab123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "finlab",
+      "password": "finlab123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "finlab",
+      "password": "finlab",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "finlab",
+      "password": "finlab",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "root",
+      "password": "root",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "root",
+      "password": "root",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "guest",
+      "password": "guest",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "guest",
+      "password": "guest",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "bank",
+      "password": "bank123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "bank",
+      "password": "bank123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "manager",
+      "password": "manager123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "manager",
+      "password": "manager123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "operator",
+      "password": "operator123",
+      "method": "form",
+      "status": 403,
+      "success": false
+    },
+    {
+      "network": "host",
+      "target": "http://127.0.0.1:19031/login",
+      "username": "operator",
+      "password": "operator123",
+      "method": "json",
+      "status": 403,
+      "success": false
+    }
+  ]
+}

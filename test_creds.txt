@@ -1,0 +1,14 @@
+admin:admin123
+admin:password
+customer:customer123
+customer:1234
+customer:123456
+test:test123
+user:user123
+finlab:finlab123
+finlab:finlab
+root:root
+guest:guest
+bank:bank123
+manager:manager123
+operator:operator123

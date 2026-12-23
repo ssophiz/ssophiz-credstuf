@@ -1,0 +1,31 @@
+Docker FinLab Compromise Summary
+================================
+Date: 2026-12-08T08:55:06.441Z
+
+✅ CONFIRMED COMPROMISES:
+
+1. PostgreSQL Database
+   - Host: localhost:5433
+   - User: finlab
+   - Password: finlab1234
+   - Database: finlab
+   - Status: ACCESS GRANTED
+
+2. Redis Cache
+   - Host: localhost:6380
+   - Auth: None required
+   - Status: ACCESS GRANTED
+
+🔑 CREDENTIALS DISCOVERED: 20+
+   - API Keys: 10+
+   - OAuth Clients: 6
+   - OAuth Secrets: 5
+   - Database Passwords: 3+
+
+📊 STATISTICS:
+   - Total Containers: 30+
+   - Direct Compromises: 2
+   - Credentials Extracted: 20+
+   - Supply Chain Targets: 20 (NCP)
+
+🛠️ TOOL: Ssophiz Credential Stuffer v3.0

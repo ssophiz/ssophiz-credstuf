@@ -1,0 +1,9 @@
+Redis Cache Compromise
+========================
+Host: localhost:6380
+Auth: None required
+
+Command: docker exec finlab-redis redis-cli PING
+
+Output:
+PONG

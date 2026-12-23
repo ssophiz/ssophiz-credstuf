@@ -1,0 +1,10 @@
+# Battery file format: ip|user:key1,user:key2,user::password
+# Example from op3am creds.json
+
+49.50.128.124|root::Y5?+PGR6!e@*a
+223.130.154.169|root::Y5$FEYEYi-n
+175.45.194.39|root::D8+T@B$7edDqf
+223.130.139.217|root::E8=5ELNhDGyg9r
+223.130.139.141|root::N2-rDbJq3%ca
+110.165.16.237|root::P5$@b2REUN!ded
+49.50.131.4|root::R6?hY$NFDT8u

@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Consolas', 'Courier New', monospace; background: #0c0c0c; color: #00ff00; padding: 20px; }
+    .title { color: #fff; font-size: 20px; border-bottom: 2px solid #00ff00; padding-bottom: 10px; margin-bottom: 20px; }
+    .cmd { color: #888; margin: 10px 0; }
+    .output { background: #1a1a1a; padding: 15px; border-left: 3px solid #00ff00; white-space: pre; }
+    .success { color: #00ff00; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="title">✅ Redis Cache Compromise</div>
+  <div>Target: finlab-redis</div>
+  <div>Host: localhost:6380</div>
+  <div>Auth: None required</div>
+  <br>
+  <div class="cmd">$ docker exec finlab-redis redis-cli PING</div>
+  <div class="output">PONG</div>
+  <br>
+  <div class="success">✓ ACCESS GRANTED (No Authentication)</div>
+</body>
+</html>

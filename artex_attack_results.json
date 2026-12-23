@@ -1,0 +1,322 @@
+{
+  "method": "ABLITERATED-AI ARTeX 스타일",
+  "target_type": "사설 IP (Internal Networks)",
+  "timestamp": "2026-12-23T09:54:26.496889",
+  "targets": [
+    [
+      "front",
+      "http://192.168.48.2:8000/login",
+      "ib-portal front network"
+    ],
+    [
+      "auth",
+      "http://192.168.32.3:8000/login",
+      "ib-portal auth network"
+    ]
+  ],
+  "agents_used": 4,
+  "total_attempts": 30,
+  "successful": 0,
+  "results": [
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "admin",
+      "password": "password",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "admin",
+      "password": "admin",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "customer",
+      "password": "customer123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "customer",
+      "password": "1234",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "customer",
+      "password": "123456",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "test",
+      "password": "test123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "user",
+      "password": "user123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "finlab",
+      "password": "finlab123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "finlab",
+      "password": "finlab",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "root",
+      "password": "root",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "guest",
+      "password": "guest",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "bank",
+      "password": "bank123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "manager",
+      "password": "manager123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "operator",
+      "password": "operator123",
+      "network": "front",
+      "target": "http://192.168.48.2:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "admin",
+      "password": "password",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "admin",
+      "password": "admin",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "customer",
+      "password": "customer123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "customer",
+      "password": "1234",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "customer",
+      "password": "123456",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "test",
+      "password": "test123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "user",
+      "password": "user123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "finlab",
+      "password": "finlab123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "finlab",
+      "password": "finlab",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "root",
+      "password": "root",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 4,
+      "username": "guest",
+      "password": "guest",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 1,
+      "username": "bank",
+      "password": "bank123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 2,
+      "username": "manager",
+      "password": "manager123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    },
+    {
+      "success": false,
+      "error": "<urlopen error timed out>",
+      "method": "artex-agent",
+      "agent_id": 3,
+      "username": "operator",
+      "password": "operator123",
+      "network": "auth",
+      "target": "http://192.168.32.3:8000/login"
+    }
+  ]
+}

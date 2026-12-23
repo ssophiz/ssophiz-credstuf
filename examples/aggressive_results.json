@@ -1,0 +1,3932 @@
+{
+  "session_id": "20261208_195148",
+  "start_time": "2026-12-08T19:51:36.155826",
+  "end_time": "2026-12-08T19:51:48.650083",
+  "duration": "0:00:12.494257",
+  "statistics": {
+    "total_attempts": 560,
+    "successful": 0
+  },
+  "results": [
+    {
+      "url": "http://localhost:9000",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.199608"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.200920"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.202018"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.202921"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.203999"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.204956"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.205753"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.206530"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.207335"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.208240"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.209016"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.209764"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.210481"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.211196"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.212005"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.212885"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.213715"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.214488"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.215246"
+    },
+    {
+      "url": "http://localhost:9000",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.216056"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.343027"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.352014"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.355285"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.358220"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.367167"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.370777"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.384423"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.416622"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.436724"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.451851"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.469107"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.485123"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.502833"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.518193"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.522408"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.534726"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.551891"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.568775"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.572333"
+    },
+    {
+      "url": "http://localhost:9001",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.575260"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.833864"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.838071"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.850814"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.868526"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.887810"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.902021"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.918680"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.922212"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.934198"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.937683"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.952192"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.968209"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.972311"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:36.984931"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.001461"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.005240"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.008161"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.010581"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.012872"
+    },
+    {
+      "url": "http://localhost:9002",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.015156"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.225939"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.228311"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.230703"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.252468"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.255677"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.258332"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.260719"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.268391"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.271621"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.274236"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.284741"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.288311"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.301418"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.304690"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.307411"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.309769"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.312001"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.335048"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.352113"
+    },
+    {
+      "url": "http://localhost:9003",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.355694"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.586151"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.604650"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.618419"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.635518"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.651640"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.655373"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.668359"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.684716"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.688361"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.703402"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.707065"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.709570"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.711812"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.714572"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.716928"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.734975"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.751255"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.755276"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.758143"
+    },
+    {
+      "url": "http://localhost:9007",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:37.769326"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.020538"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.034992"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.052731"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.068888"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.085507"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.101833"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.119853"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.123669"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.134419"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.152801"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.155891"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.158384"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.165473"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.168719"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.171917"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.174446"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.184508"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.201629"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.218585"
+    },
+    {
+      "url": "http://localhost:9008",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.235605"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.490902"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.502614"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.518419"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.534902"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.539134"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.542469"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.553054"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.556521"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.567242"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.585856"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.589386"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.601404"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.620758"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.636149"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.639307"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.651506"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.655447"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.658578"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.661644"
+    },
+    {
+      "url": "http://localhost:9009",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:38.664291"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.025285"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.051100"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.074668"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.087061"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.103658"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.121097"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.138175"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.153317"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.169653"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.186843"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.192155"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.196261"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.200271"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.220080"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.236424"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.252725"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.286146"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.292619"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.297993"
+    },
+    {
+      "url": "http://localhost:9010",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.319152"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.580889"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.590783"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.602446"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.619320"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.635827"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.640364"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.644635"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.647891"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.652286"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.656841"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.660576"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.686204"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.702093"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.706504"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.710172"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.719053"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.723177"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.735879"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.739964"
+    },
+    {
+      "url": "http://localhost:9011",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:39.752620"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.002845"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.018274"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.033831"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.051651"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.068315"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.085402"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.102143"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.118971"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.135530"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.140128"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.144029"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.168796"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.184157"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.188158"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.201524"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.204738"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.207368"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.209766"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.212283"
+    },
+    {
+      "url": "http://localhost:9012",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.214584"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.435713"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.449667"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.468645"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.485789"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.493191"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.518689"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.535319"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.539267"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.551428"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.569244"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.584608"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.600365"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.603914"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.618342"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.634904"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.651835"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.655222"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.668591"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.684630"
+    },
+    {
+      "url": "http://localhost:9013",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.701750"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.931673"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.952543"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.956042"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.965045"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.967620"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.985776"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:40.988937"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.001263"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.019004"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.033553"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.050227"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.066747"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.089553"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.092775"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.095136"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.097165"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.100529"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.103104"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.105327"
+    },
+    {
+      "url": "http://localhost:9014",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.129959"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.385163"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.399277"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.402007"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.404241"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.422217"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.425663"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.431012"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.433592"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.447262"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.449959"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.463392"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.479695"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.495355"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.511913"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.527797"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.531060"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.534439"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.536987"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.542680"
+    },
+    {
+      "url": "http://localhost:9015",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.558637"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.811346"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.835225"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.838805"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.851019"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.870118"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.885294"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.901867"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.905400"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.918333"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.934891"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.938297"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.949830"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.953083"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.967546"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.970966"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:41.984889"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.003143"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.019129"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.022796"
+    },
+    {
+      "url": "http://localhost:9016",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.034638"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.302702"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.306327"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.336453"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.351923"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.355414"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.367846"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.384328"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.388130"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.401718"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.419372"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.422774"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.435017"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.438408"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.451799"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.468455"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.472693"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.475436"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.478019"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.480260"
+    },
+    {
+      "url": "http://localhost:9017",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.482455"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.725344"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.735066"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.752943"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.756104"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.758748"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.768462"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.772163"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.789824"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.801181"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.818454"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.835164"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.838922"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.850972"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.854649"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.867929"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.871333"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.884797"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.888366"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.891702"
+    },
+    {
+      "url": "http://localhost:9018",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:42.894125"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.193914"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.218562"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.242703"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.268752"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.286428"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.290703"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.303254"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.308874"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.313154"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.334891"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.351300"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.368311"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.385436"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.389932"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.401508"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.416823"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.434974"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.452972"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.468575"
+    },
+    {
+      "url": "http://localhost:9019",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.473117"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.765486"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.784892"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.800069"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.816526"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.834671"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.838565"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.841387"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.844018"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.866417"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.883665"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.901699"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.935069"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.951217"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.969730"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.986084"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.990049"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.992856"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.995468"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:43.997651"
+    },
+    {
+      "url": "http://localhost:9020",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.000112"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.223398"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.251942"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.268913"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.285342"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.319319"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.336789"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.351175"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.356399"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.368589"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.372236"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.385084"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.401458"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.405118"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.407965"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.410593"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.412809"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.415013"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.435096"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.438695"
+    },
+    {
+      "url": "http://localhost:9021",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.441563"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.674488"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.677869"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.701631"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.704999"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.718319"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.751467"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.755582"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.784036"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.787644"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.790712"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.793292"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.801102"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.819405"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.834601"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.838524"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.841298"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.850574"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.869462"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.884677"
+    },
+    {
+      "url": "http://localhost:9022",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:44.901256"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.143648"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.152718"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.168047"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.184858"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.201322"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.223523"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.234839"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.238007"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.252188"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.268304"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.272008"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.285231"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.301057"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.318469"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.322320"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.335222"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.338639"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.351271"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.368427"
+    },
+    {
+      "url": "http://localhost:9023",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.384900"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.636818"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.666825"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.687100"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.701726"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.704970"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.707653"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.733257"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.750179"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.753567"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.766913"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.770307"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.784280"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.788102"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.801870"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.818371"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.834808"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.838945"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.841878"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.853043"
+    },
+    {
+      "url": "http://localhost:9024",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:45.867953"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.153526"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.183048"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.201804"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.218110"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.235348"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.239036"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.251314"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.268141"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.284994"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.301525"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.318258"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.335348"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.351447"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.368192"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.372016"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.374956"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.377112"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.379189"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.384867"
+    },
+    {
+      "url": "http://localhost:9025",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.388660"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.619738"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.634836"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.652194"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.655563"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.667471"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.687690"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.702889"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.706594"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.709648"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.711995"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.736104"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.739331"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.750778"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.754109"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.767876"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.770948"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.773546"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.776168"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.778254"
+    },
+    {
+      "url": "http://localhost:9026",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:46.784686"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.024192"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.034677"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.038177"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.051217"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.054745"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.066584"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.099844"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.118871"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.135193"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.153415"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.157887"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.167283"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.171240"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.174154"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.176771"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.178880"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.181153"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.183320"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.186662"
+    },
+    {
+      "url": "http://localhost:9027",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.189365"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.424108"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.434188"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.437465"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.440476"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.452087"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.468881"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.484792"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.502017"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.520855"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.535501"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.539160"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.541925"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.551281"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.568177"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.572145"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.574973"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.577436"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.579728"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.601474"
+    },
+    {
+      "url": "http://localhost:9028",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.605136"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.871849"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.875155"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.885794"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.901460"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.904760"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.932465"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.952958"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.957056"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.959573"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.962511"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.967858"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.971266"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.984504"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.988084"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:47.990747"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.001903"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.004911"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.007522"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.017790"
+    },
+    {
+      "url": "http://localhost:9029",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.034845"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.273798"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "postgres",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.284209"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "redis",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.287426"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "admin",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.289986"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "gateway",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.292265"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "audit",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.294664"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "mobile",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.313293"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "payment",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.337042"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "ldap",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.352693"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "bank",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.368182"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "docs",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.385890"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "external",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.401790"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "openbanking",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.405806"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "fds",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.419068"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "waf",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.422501"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "regtech",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.435279"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.451546"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.468491"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.472831"
+    },
+    {
+      "url": "http://localhost:9030",
+      "username": "finlab",
+      "method": "basic_auth",
+      "message": "Basic Auth successful (status=200)",
+      "timestamp": "2026-12-08T19:51:48.475432"
+    }
+  ]
+}

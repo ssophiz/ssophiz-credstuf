@@ -1,0 +1,14 @@
+PostgreSQL Database Compromise
+================================
+User: finlab
+Password: finlab1234
+Database: finlab
+
+Command: docker exec finlab-db psql -U finlab -d finlab -c "SELECT current_user, current_database(), version();"
+
+Output:
+ current_user | current_database |                                         version                                          
+--------------+------------------+------------------------------------------------------------------------------------------
+ finlab       | finlab           | PostgreSQL 15.20 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+(1 row)
+

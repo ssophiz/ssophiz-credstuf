@@ -1,0 +1,13 @@
+{
+  "session_id": "20261208_144135",
+  "start_time": "2026-12-08T14:41:34.782189",
+  "end_time": "2026-12-08T14:41:35.717554",
+  "duration_seconds": 0.935365,
+  "statistics": {
+    "total": 19,
+    "successful": 0,
+    "failed": 19,
+    "success_rate": "0.00%"
+  },
+  "results": []
+}
